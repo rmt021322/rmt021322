@@ -20,6 +20,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
-- ▷ [운영자 쪼러가기](https://blog.naver.com/rmt021322)
+
+- ▷ [놀이터 이용수칙](https://blog.naver.com/licoralke)
 - ▷ [래닝잇 구경가기](https://blog.naver.com/licoralke)
+- ▷ [운영자 쪼러가기](https://blog.naver.com/rmt021322)
 -->
