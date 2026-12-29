@@ -1,7 +1,7 @@
 <img width="859" height="315" alt="깃타이틀" src="https://github.com/user-attachments/assets/3b0b9ca8-2bb9-46b1-911c-abb2ce5edaea" />
 
 ## 일상과 상상을 연결하는 디지털 놀이터
- ▷ [운영자 쪼러가기](https://blog.naver.com/rmt021322)
+ ▷ [운영자 쪼러가기](https://blog.naver.com/rmt021322) (Naver Blog)
 
 
  
